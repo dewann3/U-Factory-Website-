@@ -1,0 +1,917 @@
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #17243b;
+    top: 0 !important;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. LOGO
+========================================= */
+
+.logo {
+    color: #14243d;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #2878ed;
+}
+
+
+/* =========================================
+   3. HEADERS
+========================================= */
+
+.topbar,
+.register-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    z-index: 5;
+}
+
+.topbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 7%;
+}
+
+.topbar .logo {
+    color: white;
+}
+
+.register-header {
+    background: white;
+    padding: 22px 7%;
+    border-bottom: 1px solid #e8edf3;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.register-link,
+.back-link {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.register-link {
+    color: white;
+    border: 1px solid #ffffff80;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.register-link:hover {
+    background: #ffffff20;
+}
+
+.back-link {
+    color: #2878ed;
+}
+
+
+/* =========================================
+   4. LANGUAGE SELECTOR
+========================================= */
+
+.language-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: white;
+    padding: 8px 10px;
+
+    border-radius: 6px;
+    min-height: 42px;
+    min-width: 155px;
+
+    position: relative;
+    z-index: 9999;
+    overflow: visible;
+}
+
+.language-box > span {
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+#languageSelector {
+    width: 125px;
+    height: 32px;
+
+    padding: 6px;
+
+    border: 1px solid #dce3ed;
+    border-radius: 5px;
+
+    background: white;
+    color: #14243d;
+
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Google Translate's own dropdown is kept off-screen.
+   The visible custom dropdown controls it through JavaScript. */
+
+#google_translate_element {
+    position: absolute !important;
+    left: -10000px !important;
+    top: 0 !important;
+
+    width: 1px !important;
+    height: 1px !important;
+
+    overflow: hidden !important;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+
+/* =========================================
+   5. HOMEPAGE HERO SECTION
+========================================= */
+
+.hero {
+    height: 100vh;
+    min-height: 600px;
+    width: 100%;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    padding: 8%;
+
+    background-image: url(
+        "https://www.ufactory.cc/upfiles/applications/202608/89K6A3FYAKGV.webp"
+    );
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 19, 37, 0.94),
+        rgba(8, 19, 37, 0.72),
+        rgba(8, 19, 37, 0.18)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    color: white;
+    max-width: 600px;
+}
+
+.tag {
+    color: #2878ed;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 70px);
+    line-height: 1.1;
+
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.tag) {
+    color: #d0d9e7;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    max-width: 440px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.primary-btn,
+.outline-btn {
+    padding: 15px 23px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.primary-btn {
+    color: white;
+    background: #2878ed;
+    border: none;
+}
+
+.outline-btn {
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+}
+
+.primary-btn:hover {
+    background: #155bc3;
+}
+
+.outline-btn:hover {
+    background: #ffffff20;
+}
+
+.bottom-label {
+    position: absolute;
+
+    bottom: 25px;
+    left: 8%;
+
+    color: #d0d9e7;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   6. REGISTRATION PAGE
+========================================= */
+
+.register-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.registration-container {
+    width: 90%;
+    max-width: 850px;
+
+    margin: 45px auto;
+    padding: 40px;
+
+    background: white;
+
+    border-radius: 10px;
+
+    box-shadow: 0 8px 35px #14243d0c;
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h1 {
+    font-size: 34px;
+
+    margin: 12px 0;
+
+    color: #14243d;
+}
+
+.form-heading > p:last-child {
+    color: #7c899d;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: bold;
+
+    color: #34435a;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #dce3ed;
+    border-radius: 5px;
+
+    outline: none;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    color: #263750;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2878ed;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 10px;
+    margin: 25px 0;
+
+    font-size: 11px;
+    line-height: 1.6;
+
+    color: #718096;
+}
+
+.consent input {
+    margin-top: 2px;
+}
+
+.submit-btn {
+    width: 100%;
+
+    padding: 16px;
+
+    background: #2878ed;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #155bc3;
+}
+
+.form-status {
+    text-align: center;
+
+    font-size: 12px;
+    margin-top: 15px;
+
+    line-height: 1.6;
+}
+
+.form-status.success {
+    color: #159568;
+}
+
+.form-status.error {
+    color: #d33b4a;
+}
+
+
+/* =========================================
+   7. FLOATING CHAT BUTTON
+========================================= */
+
+.chat-button {
+    position: fixed;
+
+    bottom: 25px;
+    right: 25px;
+
+    z-index: 50;
+
+    padding: 16px 23px;
+
+    background: #2878ed;
+    color: white;
+
+    border: none;
+    border-radius: 50px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 5px 25px #0003;
+}
+
+.chat-button:hover {
+    background: #155bc3;
+}
+
+
+/* =========================================
+   8. CHATBOX
+========================================= */
+
+.chatbox {
+    position: fixed;
+
+    bottom: 95px;
+    right: 25px;
+
+    width: 380px;
+    height: 550px;
+
+    background: white;
+
+    border-radius: 13px;
+
+    box-shadow: 0 10px 50px #0003;
+
+    display: none;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    z-index: 100;
+}
+
+.chatbox.active {
+    display: flex;
+    animation: slideUp .25s ease;
+}
+
+@keyframes slideUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   9. CHAT HEADER
+========================================= */
+
+.chat-header {
+    background: #14243d;
+    color: white;
+
+    padding: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-shrink: 0;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.avatar,
+.intro-icon {
+    width: 40px;
+    height: 40px;
+
+    background: #2878ed;
+    color: white;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 10px;
+
+    font-size: 22px;
+}
+
+.chat-header h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.chat-header p {
+    font-size: 10px;
+    color: #bdc9da;
+}
+
+.online {
+    display: inline-block;
+
+    height: 7px;
+    width: 7px;
+
+    background: #28d69a;
+
+    border-radius: 50%;
+}
+
+.close {
+    background: none;
+    border: none;
+
+    color: white;
+
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   10. CHAT CONTENT
+========================================= */
+
+.chat-content {
+    flex: 1;
+
+    min-height: 0;
+    min-width: 0;
+
+    overflow-y: auto;
+
+    padding: 18px;
+
+    background: #f7f9fc;
+}
+
+.intro {
+    text-align: center;
+
+    padding: 10px 5px 20px;
+}
+
+.intro-icon {
+    margin: 0 auto 12px;
+
+    background: #e5efff;
+    color: #2878ed;
+}
+
+.intro h3 {
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.intro p {
+    font-size: 11px;
+
+    color: #78859a;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   11. CHAT MESSAGES
+========================================= */
+
+.messages {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    min-width: 0;
+}
+
+.message {
+    max-width: 88%;
+
+    padding: 12px 14px;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+    border-radius: 10px;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.bot {
+    background: white;
+
+    color: #283951;
+
+    align-self: flex-start;
+
+    border: 1px solid #e6eaf0;
+}
+
+.user {
+    background: #2878ed;
+
+    color: white;
+
+    align-self: flex-end;
+}
+
+.typing {
+    font-size: 11px;
+    color: #8996a9;
+}
+
+
+/* =========================================
+   12. CHAT SUGGESTION BUTTONS
+========================================= */
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+}
+
+.options button {
+    background: white;
+
+    border: 1px solid #2878ed;
+    color: #2878ed;
+
+    border-radius: 20px;
+
+    padding: 9px 12px;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    max-width: 100%;
+
+    white-space: normal;
+    text-align: left;
+
+    line-height: 1.5;
+}
+
+.options button:hover {
+    background: #2878ed;
+    color: white;
+}
+
+
+/* =========================================
+   13. CHAT INPUT
+========================================= */
+
+.chat-input-area {
+    display: flex;
+
+    gap: 8px;
+    padding: 12px;
+
+    border-top: 1px solid #eee;
+
+    background: white;
+
+    flex-shrink: 0;
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+
+    border: 1px solid #dce2eb;
+
+    border-radius: 6px;
+
+    outline: none;
+
+    padding: 12px;
+
+    font-size: 12px;
+}
+
+.chat-input-area input:focus {
+    border-color: #2878ed;
+}
+
+.chat-input-area button {
+    width: 40px;
+    flex-shrink: 0;
+
+    border: none;
+
+    background: #2878ed;
+    color: white;
+
+    border-radius: 6px;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.chat-input-area button:hover {
+    background: #155bc3;
+}
+
+.chat-footer {
+    text-align: center;
+
+    padding: 8px;
+
+    color: #9ba5b5;
+
+    font-size: 9px;
+
+    background: white;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   14. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .registration-container {
+        padding: 25px 18px;
+        margin: 25px auto;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .register-header {
+        padding: 18px;
+    }
+
+    .topbar {
+        padding: 20px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .register-link {
+        padding: 9px;
+        font-size: 11px;
+    }
+
+    .back-link {
+        font-size: 11px;
+    }
+
+    .language-box {
+        padding: 6px;
+        min-width: 0;
+        gap: 5px;
+    }
+
+    #languageSelector {
+        width: 105px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 7%;
+        min-height: 100vh;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .chatbox {
+        width: calc(100% - 20px);
+
+        right: 10px;
+        bottom: 85px;
+
+        height: min(550px, calc(100dvh - 105px));
+    }
+
+    .chat-button {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+
+/* =========================================
+   15. SMALL SCREEN ADJUSTMENTS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .topbar {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .language-box {
+        gap: 3px;
+    }
+
+    .language-box > span {
+        font-size: 14px;
+    }
+
+    #languageSelector {
+        width: 90px;
+        font-size: 9px;
+    }
+
+    .register-link {
+        padding: 7px;
+        font-size: 10px;
+    }
+
+}

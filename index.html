@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UFACTORY | AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="hero">
+
+        <div class="overlay"></div>
+
+        <header class="topbar">
+
+            <a href="index.html" class="logo">
+                UFACTORY<span>.</span>
+            </a>
+
+            <div class="header-actions">
+
+                <div class="language-box">
+                     <span aria-hidden="true">🌐</span>
+                      <select id="languageSelector" aria-label="Select language">
+                         <option value="en">English</option>
+                         <option value="zh-CN">中文 (Chinese)</option>
+                     </select>
+                </div>
+
+                <a href="register.html" class="register-link">
+                    Register ↗
+                </a>
+
+            </div>
+
+        </header>
+
+        <div class="hero-content">
+
+            <p class="tag">
+                INTELLIGENT AUTOMATION
+            </p>
+
+            <h1>
+                Welcome to the<br>
+                Future of Robotics.
+            </h1>
+
+            <p>
+                Discover intelligent automation and explore
+                innovative robotic solutions with our AI assistant.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="register.html" class="primary-btn">
+                    Get Started →
+                </a>
+
+                <button class="outline-btn" onclick="openChat()">
+                    Chat with AI
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="bottom-label">
+            SMART ROBOTICS · INTELLIGENT AUTOMATION
+        </div>
+
+    </main>
+
+    <!-- CHATBOT -->
+    <section class="chatbox notranslate" id="chatbox">
+
+        <div class="chat-header">
+
+            <div class="profile">
+
+                <div class="avatar">✦</div>
+
+                <div>
+                    <h3>UFACTORY AI Assistant</h3>
+
+                    <p>
+                        <span class="online"></span>
+                        Online
+                    </p>
+                </div>
+
+            </div>
+
+            <button class="close" onclick="toggleChat()" aria-label="Close chat">
+                ×
+            </button>
+
+        </div>
+
+        <div class="chat-content" id="chatContent">
+
+            <div class="intro">
+
+                <div class="intro-icon">✦</div>
+
+                <h3>Hello! Welcome to UFACTORY.</h3>
+
+                <p>
+                    Before we get started, I'd love to know a little
+                    about you so I can assist you better!
+                </p>
+
+            </div>
+
+            <div class="messages" id="messages"></div>
+
+        </div>
+
+        <div class="chat-input-area">
+
+            <input
+                id="userInput"
+                type="text"
+                placeholder="Type your message..."
+                aria-label="Type your message"
+            >
+
+            <button onclick="sendMessage()" aria-label="Send message">
+                ↑
+            </button>
+
+        </div>
+
+        <div class="chat-footer">
+            Powered by UFACTORY AI
+        </div>
+
+    </section>
+
+    <button class="chat-button notranslate" onclick="toggleChat()">
+        ✦ Chat with AI
+    </button>
+
+</body>
+</html>

@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UFACTORY | Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="register-page">
+
+    <!-- HEADER -->
+
+    <header class="register-header">
+
+        <a href="index.html" class="logo">
+            UFACTORY<span>.</span>
+        </a>
+
+        <div class="header-actions">
+
+            <div class="language-box">
+
+                <span aria-hidden="true">🌐</span>
+
+                <select
+                    id="languageSelector"
+                    aria-label="Select language"
+                >
+                    <option value="en">English</option>
+                    <option value="zh-CN">中文 (Chinese)</option>
+                </select>
+
+            </div>
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- REGISTRATION FORM -->
+
+    <main class="registration-container">
+
+        <div class="form-heading">
+
+            <p class="tag">
+                GET STARTED WITH UFACTORY
+            </p>
+
+            <h1>Visitor Registration</h1>
+
+            <p>
+                Please provide your information below so we can
+                better understand your needs and assist you.
+            </p>
+
+        </div>
+
+
+        <form id="registrationForm">
+
+            <div class="form-grid">
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="fullName">
+                        Full Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="example@email.com"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PHONE -->
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number *
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="+1 234 567 890"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- COMPANY -->
+
+                <div class="form-group">
+
+                    <label for="company">
+                        Company Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="company"
+                        placeholder="Enter company name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- COUNTRY -->
+
+                <div class="form-group">
+
+                    <label for="country">
+                        Country *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="country"
+                        placeholder="Enter your country"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- DATE OF BIRTH -->
+
+                <div class="form-group">
+
+                    <label for="birthDate">
+                        Date of Birth
+                    </label>
+
+                    <input
+                        type="date"
+                        id="birthDate"
+                    >
+
+                </div>
+
+
+                <!-- INDUSTRY -->
+
+                <div class="form-group">
+
+                    <label for="industry">
+                        Industry *
+                    </label>
+
+                    <select id="industry" required>
+
+                        <option value="">
+                            Select your industry
+                        </option>
+
+                        <option value="Manufacturing">
+                            Manufacturing
+                        </option>
+
+                        <option value="Automotive">
+                            Automotive
+                        </option>
+
+                        <option value="Electronics">
+                            Electronics
+                        </option>
+
+                        <option value="Healthcare">
+                            Healthcare
+                        </option>
+
+                        <option value="Education">
+                            Education
+                        </option>
+
+                        <option value="Research & Development">
+                            Research & Development
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- REASON FOR CONTACT -->
+
+                <div class="form-group">
+
+                    <label for="purpose">
+                        Reason for Contact *
+                    </label>
+
+                    <select id="purpose" required>
+
+                        <option value="">
+                            Select a reason
+                        </option>
+
+                        <option value="Product Information">
+                            Product Information
+                        </option>
+
+                        <option value="Robotic Assembly">
+                            Robotic Assembly
+                        </option>
+
+                        <option value="Request a Quotation">
+                            Request a Quotation
+                        </option>
+
+                        <option value="Technical Support">
+                            Technical Support
+                        </option>
+
+                        <option value="Business Partnership">
+                            Business Partnership
+                        </option>
+
+                        <option value="General Inquiry">
+                            General Inquiry
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- ADDITIONAL INFORMATION -->
+
+                <div class="form-group full-width">
+
+                    <label for="message">
+                        Additional Information
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="4"
+                        placeholder="Tell us about your project (optional)..."
+                    ></textarea>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONSENT -->
+
+            <label class="consent">
+
+                <input
+                    type="checkbox"
+                    id="consent"
+                    required
+                >
+
+                <span>
+                    I agree to provide this information for the purpose of responding to my inquiry.
+                </span>
+
+            </label>
+
+
+            <!-- SUBMIT BUTTON -->
+
+            <button type="submit" class="submit-btn">
+                Submit Registration →
+            </button>
+
+
+            <!-- FORM STATUS -->
+
+            <p
+                id="formStatus"
+                class="form-status"
+                aria-live="polite"
+            ></p>
+
+        </form>
+
+    </main>
+
+
+    <!-- CHATBOT -->
+
+    <section class="chatbox notranslate" id="chatbox">
+
+        <div class="chat-header">
+
+            <div class="profile">
+
+                <div class="avatar">✦</div>
+
+                <div>
+
+                    <h3>UFACTORY AI Assistant</h3>
+
+                    <p>
+                        <span class="online"></span>
+                        Online
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button
+                class="close"
+                onclick="toggleChat()"
+                aria-label="Close chat"
+            >
+        
+            </button>
+
+        </div>
+
+
+        <div class="chat-content" id="chatContent">
+
+            <div class="intro">
+
+                <div class="intro-icon">✦</div>
+
+                <h3>
+                    Hello! Welcome to UFACTORY.
+                </h3>
+
+                <p>
+                    Need help with registration or robotic automation?
+                    I'm here to assist you!
+                </p>
+
+            </div>
+
+            <div class="messages" id="messages"></div>
+
+        </div>
+
+
+        <div class="chat-input-area">
+
+            <input
+                id="userInput"
+                type="text"
+                placeholder="Type your message..."
+                aria-label="Type your message"
+            >
+
+            <button
+                onclick="sendMessage()"
+                aria-label="Send message"
+            >
+                ↑
+            </button>
+
+        </div>
+
+
+        <div class="chat-footer">
+            Powered by UFACTORY AI
+        </div>
+
+    </section>
+
+
+    <!-- CHAT BUTTON -->
+
+    <button
+        class="chat-button notranslate"
+        onclick="toggleChat()"
+    >
+        ✦ Chat with AI
+    </button>
+
+</body>
+</html>
